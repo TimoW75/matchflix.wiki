@@ -1,6 +1,6 @@
 * Handlebars
 * SCSS
-* 428 x 926 Viewport 
+* 428x 926x Viewport 
 * Mongoose
 * EsLint 
 * Beautify
