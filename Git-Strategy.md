@@ -1,0 +1,7 @@
+# Git strategy
+
+1. Clone de repository naar je laptop.
+2. run `npm install`
+3. `git checkout development`
+4. `git pull` om alles te update.
+5. `git add .` naar `git commit -m (message)` en dan `git push`
