@@ -1,4 +1,4 @@
 * Handlebars
 * SCSS
-* 428 x 926x 
+* 428 x 926 Viewport
 * Mongoose
