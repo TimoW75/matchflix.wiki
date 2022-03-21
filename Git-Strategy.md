@@ -5,3 +5,5 @@
 3. `git checkout development`
 4. `git pull` om alles te update.
 5. `git add .` naar `git commit -m (message)` en dan `git push`
+
+* aanmaken van een branch met `git branch -b (name)`
