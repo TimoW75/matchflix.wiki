@@ -1,4 +1,6 @@
+#Heroku
 
+For our deployment we used Heroku. Heroku is a free cloud application platform that can host your Node.js apps. Connect your github repo to heroku and heroku will deploy your app so that it can be used in the cloud. We chose Heroku because are teams is familiar with this hosting platform. We have used it before and found it to work well.  
 
 
 # Deploy your app
