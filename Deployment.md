@@ -22,5 +22,3 @@ web:node index.js
 Our app is live on Heroku and can be visited with the following link:
 https://matchflix-tech.herokuapp.com/
 The app is made for a device with a viewport of 428x926.
-web:node index.js
-```
