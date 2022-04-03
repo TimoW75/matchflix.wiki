@@ -1,0 +1,45 @@
+# Topic
+
+For my topic i chose to work on postprocessors. A postprocessor is used to reduce the size of a file that gets send to the client with help of minifying. A postprocessor alligns and refurbish the given code to have the best possible outcome for today’s browsers. This reduced file size helps to reduce the time the user has to wait for the data to arrive from the server. This means that the app works faster and more efficient. 
+ 
+2 sorts of postprocessors were usefull for our project. A processor for Javascript and a processor for CSS. Since we wrote more CSS than Javascript i have chosen to use a postprocessor for css that minifies the code that gets compiled by SASS. 
+I chose to use the npm package postcss since it is well known, has a lot of downloads and i still up to date. With postcss i chose to use cssnano to compile the code. Cssnano takes the css code and runs it through optimisations to ensure that the file that gets send to the client is as small as possible. This process can reduce the file sizes up to 55%.
+
+To install postcss and cssnano simply run the folowing commands:
+
+1. Install the package cssnano from postcss:
+````bash
+npm install cssnano postcss --save-dev
+````
+
+2. Install the postcss runner:
+````bash
+npm install --save-dev postcss-cli
+````
+
+3. Make a config file for cssnano:
+````bash
+touch postcss.config.js
+````
+
+4. For the default settings insert the following code:
+````javascript
+module.exports = {
+    plugins: [
+        require('cssnano')({
+            preset: 'default',
+        }),
+    ],
+};
+````
+
+5. Make a run command in the package.json:
+````json
+"cssnano": "npx postcss static/styles/main.css > static/styles/output.css"
+````
+
+6. Run the command in your terminal:
+````bash
+npm run cssnano
+````
+
