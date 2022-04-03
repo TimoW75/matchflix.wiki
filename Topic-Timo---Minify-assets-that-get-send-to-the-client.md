@@ -35,7 +35,7 @@ module.exports = {
 
 5. Make a run command in the package.json:
 ````json
-"cssnano": "npx postcss static/styles/main.css > static/styles/output.css"
+"cssnano": "npx postcss static/styles/input.css > static/styles/output.css"
 ````
 
 6. Run the command in your terminal:
@@ -43,3 +43,7 @@ module.exports = {
 npm run cssnano
 ````
 
+7. If you get an error saying: Npx command not found run the folowwing command:
+````bash
+npm install npx
+````
