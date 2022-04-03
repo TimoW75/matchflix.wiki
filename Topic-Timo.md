@@ -47,3 +47,49 @@ npm run cssnano
 ````bash
 npm install npx
 ````
+
+# Gulp
+
+Added gulp to automate the cssnano run command on sass watch save. 
+
+1. Install the gulp-cssnano package:
+````bash
+npm install gulp-cssnano --save-dev
+````
+
+2. Create the gulpfile.js for configuration:
+````bash
+touch gulpfile.js
+````
+
+3. Added the configuration settings for gulp:
+````javascript
+const { src, dest } = require("gulp");
+const gulp = require ('gulp');
+const sass = require('gulp-sass')(require('sass'));
+const postcss = require('gulp-postcss');
+const cssnano = require('cssnano');
+const rename = require('gulp-rename');
+
+
+gulp.task('cssminify', function(cb){
+  return src('./sass/*.scss')
+        .pipe(sass().on("error", sass.logError))
+        .pipe(dest('./static/styles'))
+        .pipe(postcss(cssnano()))
+        .pipe(rename({
+            extname: '.min.css'
+          }))
+        .pipe(dest('./static/styles'));
+      cb()
+});
+
+gulp.task('watch', function(cb){
+  gulp.watch('./sass/**/*.scss', gulp.series(['cssminify']));
+  // gulp.watch('./**/*.js');
+  // gulp.watch('./views/**/*.hbs')
+  cb();
+})
+
+````
+
