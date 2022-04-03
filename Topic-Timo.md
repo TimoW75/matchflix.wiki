@@ -52,9 +52,12 @@ npm install npx
 
 Added gulp to automate the cssnano run command on sass watch save. 
 
-1. Install the gulp-cssnano package:
+1. Install the gulp packages for cssnano, sass and postcss:
 ````bash
 npm install gulp-cssnano --save-dev
+npm install gulp-sass--save-dev
+npm install gulp-rename--save-dev
+npm install gulp-postcss--save-dev
 ````
 
 2. Create the gulpfile.js for configuration:
