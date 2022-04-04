@@ -11,5 +11,5 @@ Members:
 * Lina Parren
 * Casper den Nijs
 * Teun van Kessel
-* Robin
+* Robin van Houten
 * Timo Werkhoven
