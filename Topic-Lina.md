@@ -1,17 +1,14 @@
 # Error Handling
-Er zijn veel soorten errors die voor kunnen komen bij het gebruiken van een app. Bij elke error is het belangijk dat
-deze duidelijk en rustig naar de gebruiker gecommuniceerd wordt. De melding van error moet duidelijk zijn, om de
-gebruiker niet af te schrikken. Het beste is nog als de melding de gebruiker helpt om de error op te lossen. Denk
-hierbij aan een regel tekst met uitleg, of een duidelijke markering van waar de error is.
+There are many types of errors that can occur when using an app. With every error it is important that it is communicated to the user clearly and calmly. The message of error must be clear, in order to not scare the user. It is best if the message helps the user to solve the error. This can be with a line of text as explanation, or a clear marking of where the error is.
 
 ## Error object
-Een error object zit ingebouwd in Node.js. Het geeft je informatie over wat er fout gaat op moment dat er een error is. Door de onderstaande code te runnen wordt het programma gestopt op moment dat er iets fout gaat. Deze fout kan dan hersteld worden door de informatie die meegegeven wordt.
+An error object is built into Node.js. It gives you information on what is going wrong when there is an error. Running the code below will stop the program when something goes wrong. The error can then be corrected by the information that is provided.
 ````javascript
 throw new Error('Can not load page')
 ````
 
 ## Exception Handler
-Een van de Exception Handlers is try /catch. Als er iets fout gaat met de code die in het gedeelte "try" staat, dan wordt de code uitgevoerd die in "catch" staat. Deze code neemt dus de controle over en zo kan de app verder werken. Is er geen exception in "try", dan wordt de code in "catch" nooit aangeraakt.
+One of the Exception Handlers is try/catch. If something goes wrong with the code in the "try" section, the code in "catch" is executed. So this code takes control and the app can continue to work. If there is no exception in "try", the code in "catch" is never touched.
 ````javascript
 try {
 //code
@@ -21,7 +18,7 @@ try {
 ````
 
 ## Uncaught exception
-Het kan gebeuren dat er een onverwachtse error optreed. Je programma zal dan vastlopen. Door onderstaande code toe te voegen krijgt de gebruiker een melding en weet hij/zij dat er iets fout is gegaan. Zo wordt de gebruiker geholpen bij het oplossen van het probleem.
+An unexpected error may occur. Your program will then crash. By adding the code below, the user will receive a message and he/she knows that something has gone wrong. This helps the user to solve the problem.
 ````javascript
 process.on('uncaughtException', err => {
 console.error('There was an uncaught error', err)
@@ -30,21 +27,21 @@ process.exit(1)
 ````
 
 ## Progressive Enhancement
-Bij het inloggen en aanmaken van een account kan er veel misgaan. Zo vergeet de gebruiker bijvoorbeeld om een wachtwoord in te voeren, na het invullen van de gebruikersnaam. Het is belangrijk dat de gebruiker dan op een vriendelijke manier verteld wordt dat hij/zij nog een wachtwoord in moet voeren. Dit geldt ook bij het aanmaken van een account, als de gebruiker vergeet om een invoerveld in te vullen. In deze app wordt de gebruiker verteld om nog een invoerveld in te vullen, op moment dat hij/zij op de knop klikt om verder te gaan. De gebruiker wordt dan niet doorgestuurd naar de volgende pagina. In plaats daarvan komt er een melding in het scherm te staan. Dit is een eenvoudige melding, die de gebruiker enkel helpt.
+When logging in and creating an account, a lot can go wrong. For example, the user forgets to enter a password after entering the username. It is important that the user is then kindly reminded to enter a password. This also applies when creating an account, if the user forgets to fill in an input field. In this app, the user is told to fill in the other input fields, the moment he/she clicks the button to continue. The user is then not redirected to the next page. Instead, a message will appear on the screen. This is a simple message that only helps the user with fixing the problem.
 
 ````javascript
 if (form) {
 form.addEventListener("submit", (event) => {
-// Zorg dat de melding nog niet tevoorschijn komt
+// Make sure the message doesnt appear yet
 event.preventDefault();
-// Roep de velden aan die gechecked moeten worden
+// Invoke the fields that need to be checked
 const inputs = event.target.querySelectorAll("input");
-// Geeft aan waar error te staan komt
+// Indicate where the error must come
 const errormelden = event.target.querySelector(".error");
 if (!inputs[0].value || !inputs[1].value) {
-// css voor error melding
+// css for error message
 errormelden.classList.add("errorcss");
-// Tekst van de melding
+// Text for error message
 errormelden.innerHTML = "Niet alle invoervelden zijn ingevuld!";
 } else {
 event.target.submit();
@@ -54,10 +51,11 @@ event.target.submit();
 ````
 
 ## 404
-Het kan voorkomen dat de gebruiker wil linken naar een pagina die niet bestaat, of dat het apparaat niet verbonden is met internet. De app gaat dan niet verder dan de huidige staat, maar het is mogelijk voor de gebruiker niet duidelijk waarom de app niet verder gaat. Dan is het belangrijk dat de gebruiker duidelijkheid krijgt over waarom er niks gebeurt. De app linkt in dit geval door naar een 404-pagina. Hier kan de gebruiker zien wat er fout gaat en het probleem oplossen.
-Onderstaande stukje code zegt: voor welke pagina dan ook (*), als er een 404 melding is, link dan door naar 404.hbs.
+It may happen that the user wants to link to a page that does not exist, or that the device is not connected to the internet. The app will then not proceed beyond its current state, but it may not be clear to the user why the app is not proceeding. It is important that the user gets clarity about why nothing is happening. In this case, the app links to a 404 page. Here the user can see what is going wrong and he/she can fix the problem.
+The code below says: for any page (*), if there is a 404 message, then link to 404.hbs.
+
 ````javascript
-app.get('*', (req, res) => {
+router.get('*', (req, res) => {
   res.status(404).render('404');
 });
 ````
