@@ -13,20 +13,20 @@ Members:
 * Robin van Houten
 * Timo Werkhoven
 
-## Concept
+## 💡 Concept
 * [Design & Styling](https://github.com/TimoW75/matchflix/wiki/Styling)
 * [Interfaces](https://github.com/TimoW75/matchflix/wiki/Interfaces)
 * [Wireflow](https://github.com/TimoW75/matchflix/wiki/Wireflow)
 
 
-## Configuration
+## ⚙️ Configuration 
 * [Coding standards](https://github.com/TimoW75/matchflix/wiki/Code-standards)
 * [Deployment](https://github.com/TimoW75/matchflix/wiki/Deployment)
 * [Git Strategy](https://github.com/TimoW75/matchflix/wiki/Git-Strategy)
 * [MVC](https://github.com/TimoW75/matchflix/wiki/MVC)
 
 
-## Topics
+## 📃 Topics 
 * [Lina](https://github.com/TimoW75/matchflix/wiki/Topic-Lina)
 * [Casper](https://github.com/TimoW75/matchflix/wiki/Topic-Casper)
 * [Teun](https://github.com/TimoW75/matchflix/wiki/Topic-Teun)
