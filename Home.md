@@ -15,6 +15,7 @@ Members:
 
 ## Concept
 * [Design & Styling](https://github.com/TimoW75/matchflix/wiki/Styling)
+* [Interfaces](https://github.com/TimoW75/matchflix/wiki/Interfaces)
 * [Wireflow](https://github.com/TimoW75/matchflix/wiki/Wireflow)
 
 
