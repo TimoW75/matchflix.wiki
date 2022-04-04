@@ -15,7 +15,7 @@ Members:
 
 ## Concept
 * [Design & Styling](https://github.com/TimoW75/matchflix/wiki/Styling)
-* [Wireflow](https://github.com/LinaParren/matching_application/wiki/Wireflow)
+* [Wireflow](https://github.com/LinaParren/matching_application/wiki/wireframes)
 
 
 ## Configuration
