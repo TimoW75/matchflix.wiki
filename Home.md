@@ -14,10 +14,9 @@ Members:
 * Timo Werkhoven
 
 ## Concept
-* [Ideas & Concept](https://github.com/TimoW75/matchflix/wiki/noginvullen) <!-- goede link toevoegen -->
 * [Design & Styling](https://github.com/TimoW75/matchflix/wiki/Styling)
 * [Wireflow](https://github.com/LinaParren/matching_application/wiki/Wireflow)
-* [Interface](https://github.com/TimoW75/matchflix/wiki/noginvullen) <!-- goede link toevoegen -->
+
 
 ## Configuration
 * [Coding standards](https://github.com/TimoW75/matchflix/wiki/Code-standards)
@@ -32,5 +31,7 @@ Members:
 * [Teun](https://github.com/TimoW75/matchflix/wiki/Topic-Teun)
 * [Robin](https://github.com/TimoW75/matchflix/wiki/Topic-Robin)
 * [Timo](https://github.com/TimoW75/matchflix/wiki/Topic-Timo)
+
+
 
 
