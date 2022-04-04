@@ -18,7 +18,7 @@
 
 
 ## Topics
-* [Lina](https://github.com/TimoW75/matchflix/wiki/topic_Lina)
+* [Lina](https://github.com/TimoW75/matchflix/wiki/Topic-Lina)
 * [Casper]()
 * [Teun]()
 * [Robin]()
