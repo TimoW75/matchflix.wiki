@@ -1,1 +1,4 @@
 # Topic Robin
+
+Ik heb gekozen voor Topic **13 Implement real-time data with socket.io**. Dit was een logische keuze omdat ik de chatfunctie ging maken. Omdat ik toch vanaf 0 moest beginnen met bouwen kon ik gelijk kijken wat socket.io inhield. Ik heb de get started gevolgd alleen dit ging niet zonder slag of stoot. De ene foutmelding na de ander stroomde binnen. Janno gaf me de tip om het in plaats van gelijk in ons project te implementeren het eerst los daarvan werkend te krijgen. Ook los van ons project gaf dit een hoop foutmeldingen. Eindstand was het grote probleem `const chat = () => { return true };` en `module.exports = { chat: chat,};` Ik had daar dus nog geen functie en blijkbaar moet je de functie ook altijd exporteren. Hierna werkte hij eindelijk. Socket.io maakt hierna een soort van sessie aan zodat je berichten realtime binnen komen bij de gene met wie je chat.
+
