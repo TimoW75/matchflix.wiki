@@ -1,6 +1,6 @@
 ## Concept
 * [Design & Styling](https://github.com/TimoW75/matchflix/wiki/Styling)
-* [Wireflow](https://github.com/LinaParren/matching_application/wiki/wireframes)
+* [Wireflow](https://github.com/TimoW75/matchflix/wiki/Wireflow)
 
 
 ## Configuration
