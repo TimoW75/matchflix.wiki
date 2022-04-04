@@ -8,8 +8,8 @@ Matchflix is an mobile application that matches users based on their favorite Ne
 
 
 Members:
-Lina Parren
-Casper den Nijs
-Teun van Kessel
-Robin
-Timo Werkhoven
+* Lina Parren
+* Casper den Nijs
+* Teun van Kessel
+* Robin
+* Timo Werkhoven
