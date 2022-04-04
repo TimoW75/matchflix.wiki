@@ -55,3 +55,9 @@ event.target.submit();
 
 ## 404
 Het kan voorkomen dat de gebruiker wil linken naar een pagina die niet bestaat, of dat het apparaat niet verbonden is met internet. De app gaat dan niet verder dan de huidige staat, maar het is mogelijk voor de gebruiker niet duidelijk waarom de app niet verder gaat. Dan is het belangrijk dat de gebruiker duidelijkheid krijgt over waarom er niks gebeurt. De app linkt in dit geval door naar een 404-pagina. Hier kan de gebruiker zien wat er fout gaat en het probleem oplossen.
+Onderstaande stukje code zegt: voor welke pagina dan ook (*), als er een 404 melding is, link dan door naar 404.hbs.
+````javascript
+app.get('*', (req, res) => {
+  res.status(404).render('404');
+});
+````
