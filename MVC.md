@@ -1,11 +1,27 @@
 # MVC
+MVC stands for Model View Controller. It's an architecture pattern that can make application development much more manageable and oversee-able.  
 
 # Model
+The model is the backend, it contains all the data logic.  
+We made a user model with validators in it.  
+  
+![image](https://user-images.githubusercontent.com/60609760/161639233-86daaf14-1276-41c5-a603-314d09d7fa26.png)
 
-# View
+This model will manage the data and will check if it correct.
+
+# View  
+The view is the frontend of the application (or the GUI).  
+The views are html documents (hbs in our case) that will be rendered as result of the controllers.  
+  
+![image](https://user-images.githubusercontent.com/60609760/161638914-de43ab3a-308e-48b1-9903-f05636b355b4.png)  
+  
+An example of an login page would be  
+  
+![image](https://user-images.githubusercontent.com/60609760/161639021-33d724db-0626-4c99-b08d-095c92a57332.png)
+
 
 # Controllers
-
+The controllers are the brains of the app, it controls how the data is displayed.  
 ### Main
 We started using an MVC folder structure. With this folder structure, instead of routing requests like this:
 
