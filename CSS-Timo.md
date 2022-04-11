@@ -1,4 +1,4 @@
-[before](heading2)
+[before]: heading2
 
 ## Before:
 ````css
