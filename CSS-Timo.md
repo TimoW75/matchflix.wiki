@@ -112,7 +112,6 @@ I have changed the variable names to match the teams chosen names. Shortend the 
 
 ````css
 
-
 .series-grid input:checked {
     opacity: 0.8;
     border-radius: 2em;
