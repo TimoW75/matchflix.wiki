@@ -15,7 +15,7 @@ Made changes to the css and added PE to my page. See code blow.
         margin: 10px auto 10px auto;
     }
 
-    // button{
+    button{
     input {
         color: transparent;
         height: 250px;
