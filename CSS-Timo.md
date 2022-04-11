@@ -112,6 +112,7 @@ I have changed the variable names to match the teams chosen names. Shortend the 
 
 ````css
 
+
 .series-grid input:checked {
     opacity: 0.8;
     border-radius: 2em;
@@ -148,7 +149,7 @@ I have changed the variable names to match the teams chosen names. Shortend the 
             appearance: none;
             position: relative;
             height: 18em;
-            width: 182px;
+            width: 13.3em;
         }
     
     section {
@@ -167,7 +168,7 @@ I have changed the variable names to match the teams chosen names. Shortend the 
 }
  
 #series-page{
-    margin-bottom: 175px;
+    margin-bottom: 11em;
 }
 
 #filtermsg{
