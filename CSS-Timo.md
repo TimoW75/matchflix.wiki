@@ -184,7 +184,7 @@ I have changed the variable names to match the teams chosen names. Shortend the 
 }
 ````
 
-##Navbar css before
+## Navbar css before
 ````css
 .navbar{
     position: fixed;
@@ -213,7 +213,7 @@ I have changed the variable names to match the teams chosen names. Shortend the 
 
 ````
 
-##navbar ccs after
+## navbar ccs after
 ````css
 // navbar
 
