@@ -1,4 +1,4 @@
-
+Made changes to the css and added PE to my page. See code blow.
 ## Before:
 ````css
 .seriesGrid {
