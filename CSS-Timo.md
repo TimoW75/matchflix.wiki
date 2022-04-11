@@ -184,6 +184,69 @@ I have changed the variable names to match the teams chosen names. Shortend the 
 }
 ````
 
+##Navbar css before
+````css
+.navbar{
+    position: fixed;
+    top: 91%;
+    width: 100%;
+    height: 150px;
+    background: $bg-gradient;
+    text-align: center;
+    border-top: 2px solid black;
+
+    a{
+        display: inline-block; 
+        width: 50px;
+        height: 50px;
+        margin: 10px 30px 0px 30px;
+        color: $text-color;
+        text-decoration: none;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    img{
+        width: 50px;
+    }   
+}   
+
+````
+
+##navbar ccs after
+````css
+// navbar
+
+.navbar{
+    position: fixed;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 100%;
+    bottom: 0;
+    background-color: $bg-rose;
+    -webkit-box-shadow: 0px -5px 5px 0px rgba(0,0,0,0.25);
+    -moz-box-shadow: 0px -5px 5px 0px rgba(0,0,0,0.25);
+    box-shadow: 0px -5px 5px 0px rgba(0,0,0,0.25);
+
+    a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: .5em;
+        color: $text-color;
+        text-decoration: none;
+        font-weight: 600;
+
+        img {
+            width: 50%;
+            margin-bottom: .25em;
+        }
+    }
+}   
+````
+
+
+
 ## Progressive Enhancement
 I have also added a bit of Progressive Enhancement on my page. At the top of the page a message will be displayed that says: Please select one or more shows. This message will disappear when a show is select, and reappear if none are selected.
 ````javascript
