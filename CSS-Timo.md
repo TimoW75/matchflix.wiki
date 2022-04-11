@@ -1,4 +1,4 @@
-Before:
+## Before:
 ````css
 .seriesGrid {
     display: grid;
@@ -106,7 +106,9 @@ Before:
 }
 ````
 
-After:
+## After:
+I have changed the variable names to match the teams chosen names. Shortend the css and combined the 2 series-grid sections of the previous code. Furthermore i have changed the px sizes to em since this was the teams chosen property.
+
 ````css
 
 .series-grid input:checked {
@@ -179,4 +181,46 @@ After:
 .hidden{
     display: none;
 }
+````
+
+## Progressive Enhancement
+I have also added a bit of Progressive Enhancement on my page. At the top of the page a message will be displayed that says: Please select one or more shows. This message will disappear when a show is select, and reappear if none are selected.
+````javascript
+
+const shows = document.querySelectorAll(".series")
+const checkbox = document.querySelectorAll(".checkbox")
+const msg = document.querySelector("#filtermsg")
+let checkedStyles = 0
+
+console.log(shows)
+console.log(checkbox)
+
+shows.forEach(element => {
+    element.addEventListener('click', () => {
+        checkbox.forEach(element => {
+            if(element.checked == true){ 
+                checkedStyles++;
+            }
+            else{}; // anders stijl naar beneden}
+            })
+            check();                                                   
+        })
+    console.log(checkedStyles)
+    checkedStyles = 0
+})
+
+
+
+
+function check (){ // check funtie
+    console.log(checkedStyles)
+    if(checkedStyles > 0){ // als er geen stijl is geselecteerd. Haal dan de classlist hidden weg
+        msg.classList.add("hidden")
+        checkedStyles = 0;
+    } 
+    else{
+        msg.classList.remove("hidden")  // als er wel een stijl is geselecteerd voeg dan de classlist hidden toe
+        checkedStyles = 0;
+    }   
+}   
 ````
